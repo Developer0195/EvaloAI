@@ -1,0 +1,8 @@
+{
+  "name": "EvaloAI - Your AI-Powered Career Co-pilot",
+  "description": "An intelligent, user-friendly platform that aggregates job listings and offers tiered services including an AI chatbot and expert career guidance to accelerate your job search.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
